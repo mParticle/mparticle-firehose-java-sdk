@@ -175,7 +175,7 @@ public abstract class Event {
          */
         SESSION_END,
         /**
-         * This is the generic event object used throughout all of mParticle's SDKs, used to log discrete events, associate with a name, an event type, and a map of keys and values.
+         * This is the generic event object used throughout all of mParticle's SDKs, used to log discrete events, associated with a name, an event type, and a map of keys and values.
          */
         CUSTOM_EVENT,
         /**
@@ -191,11 +191,11 @@ public abstract class Event {
          */
         PRIVACY_SETTING_CHANGE,
         /**
-         * The mParticle mobile and Javascript SDKs provide APIs to associate user attributes with the current user. This event represents when a user changes, either by adding, removing, or updated an attribute associated with profile.
+         * The mParticle mobile and Javascript SDKs provide APIs to associate user attributes with the current user. This event represents when a user changes, either by adding, removing, or updating an attribute associated with a profile.
          */
         USER_ATTRIBUTE_CHANGE,
         /**
-         * Similar to user attributes, users can have 1 or more associated IDs, such as email. This event will fire when a user adds, removed, or updates an identity.
+         * Similar to user attributes, users can have 1 or more associated IDs, such as email. This event will fire when a user adds, removes, or updates an identity.
          */
         USER_IDENTITY_CHANGE,
         /**
@@ -229,7 +229,7 @@ public abstract class Event {
 
         ATTRIBUTION,
         /**
-         * This event represents when the users opens a push notification.
+         * This event represents when the user opens a push notification.
          */
         PUSH_MESSAGE_OPEN;
 
